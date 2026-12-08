@@ -1,0 +1,16 @@
+{
+  "name": "crmc-campus-scorm-function",
+  "version": "1.0.0",
+  "private": true,
+  "main": "main.js",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node local-server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "pg": "^8.16.3"
+  }
+}
